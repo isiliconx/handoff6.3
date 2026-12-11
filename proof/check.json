@@ -1,0 +1,146 @@
+{
+  "scoreLengthSeconds": 75,
+  "voiceCounts": [
+    {
+      "name": "Clarinet",
+      "count": 83,
+      "lead": 44,
+      "low": 50,
+      "high": 79
+    },
+    {
+      "name": "Violin I",
+      "count": 98,
+      "lead": 38,
+      "low": 60,
+      "high": 81
+    },
+    {
+      "name": "Violin II",
+      "count": 79,
+      "lead": 21,
+      "low": 55,
+      "high": 79
+    },
+    {
+      "name": "Viola",
+      "count": 78,
+      "lead": 25,
+      "low": 48,
+      "high": 67
+    },
+    {
+      "name": "Cello",
+      "count": 67,
+      "lead": 23,
+      "low": 36,
+      "high": 53
+    }
+  ],
+  "checks": 1261,
+  "transfers": [
+    [
+      "Clarinet",
+      "Violin I",
+      5
+    ],
+    [
+      "Clarinet",
+      "Violin II",
+      5
+    ],
+    [
+      "Clarinet",
+      "Viola",
+      5
+    ],
+    [
+      "Clarinet",
+      "Cello",
+      5
+    ],
+    [
+      "Violin I",
+      "Clarinet",
+      5
+    ],
+    [
+      "Violin I",
+      "Violin II",
+      5
+    ],
+    [
+      "Violin I",
+      "Viola",
+      5
+    ],
+    [
+      "Violin I",
+      "Cello",
+      5
+    ],
+    [
+      "Violin II",
+      "Clarinet",
+      5
+    ],
+    [
+      "Violin II",
+      "Violin I",
+      5
+    ],
+    [
+      "Violin II",
+      "Viola",
+      5
+    ],
+    [
+      "Violin II",
+      "Cello",
+      5
+    ],
+    [
+      "Viola",
+      "Clarinet",
+      5
+    ],
+    [
+      "Viola",
+      "Violin I",
+      5
+    ],
+    [
+      "Viola",
+      "Violin II",
+      5
+    ],
+    [
+      "Viola",
+      "Cello",
+      5
+    ],
+    [
+      "Cello",
+      "Clarinet",
+      5
+    ],
+    [
+      "Cello",
+      "Violin I",
+      5
+    ],
+    [
+      "Cello",
+      "Violin II",
+      5
+    ],
+    [
+      "Cello",
+      "Viola",
+      5
+    ]
+  ],
+  "interrupted": 0,
+  "peakCameraError": 0,
+  "peakAudioDiff": 0.1869773845259827
+}

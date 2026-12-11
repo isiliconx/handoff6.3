@@ -1,0 +1,406 @@
+seat,role,beat,seconds,sounding_midi,length,articulation
+Clarinet,cantus,0,0.0230,62,0.9375,attack
+Cello,inner 1,0,0.0274,38,2.3438,attack
+Viola,inner 2,1,0.6489,50,1.7625,attack
+Clarinet,cantus,1.5,0.9605,69,0.3125,legato
+Violin II,inner 3,1.5,0.9634,57,0.9063,attack
+Clarinet,cantus,2,1.2730,68,0.3125,legato
+Clarinet,cantus,2.5,1.5855,69,0.3125,legato
+Clarinet,cantus,3,1.8980,65,0.6250,legato
+Violin II,inner 3,3,1.9057,57,0.4562,pizzicato
+Clarinet,cantus,4,2.5230,64,0.6250,legato
+Cello,inner 1,4,2.5262,36,2.3438,attack
+Viola,inner 2,4,2.5291,52,2.2000,attack
+Violin I,inner 4,4.04,2.5518,64,1.1937,attack
+Violin II,inner 3,4.5,2.8429,55,1.5313,attack
+Clarinet,cantus,5,3.1480,62,0.9375,legato
+Violin I,inner 4,6,3.7766,62,0.6062,legato
+Clarinet,cantus,6.5,4.0855,60,0.3125,legato
+Clarinet,cantus,7,4.3980,57,0.6250,legato
+Violin II,inner 3,7,4.4046,59,0.4562,pizzicato
+Violin I,inner 4,7,4.4071,64,0.5437,legato
+Clarinet,cantus,8,5.0230,58,0.9375,legato
+Cello,inner 1,8,5.0248,46,2.3438,attack
+Viola,inner 2,8,5.0298,50,2.2000,attack
+Violin II,inner 3,8.5,5.3437,65,1.5313,attack
+Violin I,inner 4,8.94,5.6196,62,0.6438,attack
+Clarinet,cantus,9.5,5.9605,62,0.3125,legato
+Clarinet,cantus,10,6.2730,65,0.6250,legato
+Violin I,inner 4,10,6.2758,60,0.6062,legato
+Clarinet,cantus,11,6.8980,69,0.3125,legato
+Violin II,inner 3,11,6.9032,57,0.4562,pizzicato
+Violin I,inner 4,11,6.9078,62,0.5437,legato
+Clarinet,cantus,11.5,7.2105,67,0.3125,legato
+Clarinet,cantus,12,7.5230,64,0.9375,legato
+Cello,inner 1,12,7.5234,45,1.7563,attack
+Viola,inner 2,12,7.5298,49,2.2000,attack
+Violin I,inner 4,12.04,7.5505,64,1.1937,attack
+Violin II,inner 3,12.5,7.8439,55,1.1250,attack
+Clarinet,cantus,13.5,8.4605,61,0.3125,legato
+Clarinet,cantus,14,8.7730,57,0.6250,legato
+Violin I,inner 4,14,8.7755,62,0.4688,legato
+Cello,inner 1,16,10.0221,38,2.3438,attack
+Violin I,cantus,16,10.0230,69,0.9375,attack
+Viola,inner 2,16,10.0293,50,2.2000,attack
+Clarinet,inner 3,16.5,10.3364,57,1.5313,attack
+Violin II,inner 4,16.94,10.6158,65,0.6438,attack
+Violin I,cantus,17.5,10.9605,74,0.3125,legato
+Violin I,cantus,18,11.2730,73,0.3125,legato
+Violin II,inner 4,18,11.2812,64,0.6062,legato
+Violin I,cantus,18.5,11.5855,74,0.3125,legato
+Violin I,cantus,19,11.8980,77,0.6250,legato
+Violin II,inner 4,19,11.9020,65,0.5437,legato
+Clarinet,inner 3,19,11.9038,57,0.4562,attack
+Cello,inner 1,20,12.5212,41,2.3438,attack
+Violin I,cantus,20,12.5230,76,0.4688,legato
+Viola,inner 2,20,12.5284,48,2.2000,attack
+Violin II,inner 4,20.04,12.5572,65,1.1937,attack
+Clarinet,inner 3,20.5,12.8368,57,1.5313,attack
+Violin I,cantus,20.75,12.9917,74,0.1563,legato
+Violin I,cantus,21,13.1480,72,0.9375,legato
+Violin II,inner 4,22,13.7823,67,0.6062,legato
+Violin I,cantus,22.5,14.0855,69,0.3125,legato
+Violin I,cantus,23,14.3980,65,0.6250,legato
+Violin II,inner 4,23,14.4010,65,0.5437,legato
+Clarinet,inner 3,23,14.4051,55,0.4562,legato
+Cello,inner 1,24,15.0208,43,2.3438,attack
+Violin I,cantus,24,15.0230,67,0.4688,legato
+Viola,inner 2,24,15.0270,50,2.2000,attack
+Clarinet,inner 3,24.5,15.3377,58,1.5313,attack
+Violin I,cantus,24.75,15.4917,69,0.1563,legato
+Violin II,inner 4,24.94,15.6135,67,0.6438,attack
+Violin I,cantus,25,15.6480,70,0.3125,legato
+Violin I,cantus,25.5,15.9605,69,0.3125,legato
+Violin I,cantus,26,16.2730,67,0.3125,legato
+Violin II,inner 4,26,16.2829,65,0.6062,legato
+Violin I,cantus,26.5,16.5855,65,0.3125,legato
+Violin I,cantus,27,16.8980,62,0.6250,legato
+Violin II,inner 4,27,16.9005,67,0.5437,legato
+Clarinet,inner 3,27,16.9060,57,0.4562,legato
+Cello,inner 1,28,17.5210,45,1.7563,attack
+Violin I,cantus,28,17.5230,64,0.9375,legato
+Viola,inner 2,28,17.5256,49,2.2000,attack
+Violin II,inner 4,28.04,17.5580,64,1.1937,attack
+Clarinet,inner 3,28.5,17.8389,55,1.1250,attack
+Violin I,cantus,29.5,18.4605,69,0.3125,legato
+Violin I,cantus,30,18.7730,67,0.6250,legato
+Violin II,inner 4,30,18.7829,62,0.4688,legato
+Violin I,cantus,31,19.3980,64,0.3125,legato
+Cello,inner 1,32,20.0218,38,2.3438,attack
+Clarinet,inner 2,32,20.0224,50,2.2000,attack
+Viola,cantus,32,20.0230,53,0.6250,attack
+Violin II,inner 3,32.5,20.3387,57,1.5313,attack
+Violin I,inner 4,32.94,20.6164,65,0.6438,attack
+Viola,cantus,33,20.6480,57,0.6250,legato
+Viola,cantus,34,21.2730,62,0.3125,legato
+Violin I,inner 4,34,21.2807,64,0.6062,legato
+Viola,cantus,34.5,21.5855,60,0.3125,legato
+Viola,cantus,35,21.8980,57,0.6250,legato
+Violin II,inner 3,35,21.8997,57,0.4562,pizzicato
+Violin I,inner 4,35,21.9025,65,0.5437,legato
+Clarinet,inner 2,36,22.5227,50,2.2000,attack
+Cello,inner 1,36,22.5229,46,2.3438,attack
+Viola,cantus,36,22.5230,58,0.9375,legato
+Violin I,inner 4,36.04,22.5567,62,1.1937,attack
+Violin II,inner 3,36.5,22.8375,65,1.5313,attack
+Viola,cantus,37.5,23.4605,57,0.3125,legato
+Viola,cantus,38,23.7730,53,0.3125,legato
+Violin I,inner 4,38,23.7819,60,0.6062,legato
+Viola,cantus,38.5,24.0855,50,0.3125,legato
+Viola,cantus,39,24.3980,53,0.6250,legato
+Violin II,inner 3,39,24.4008,57,0.4562,pizzicato
+Violin I,inner 4,39,24.4014,62,0.5437,legato
+Viola,cantus,40,25.0230,52,0.6250,legato
+Clarinet,inner 2,40,25.0235,60,2.2000,attack
+Cello,inner 1,40,25.0243,36,2.3438,attack
+Violin II,inner 3,40.5,25.3367,55,1.5313,attack
+Violin I,inner 4,40.94,25.6139,64,0.6438,attack
+Viola,cantus,41,25.6480,55,0.9375,legato
+Violin I,inner 4,42,26.2827,60,0.6062,legato
+Viola,cantus,42.5,26.5855,53,0.3125,legato
+Viola,cantus,43,26.8980,52,0.3125,legato
+Violin I,inner 4,43,26.9007,64,0.5437,legato
+Violin II,inner 3,43,26.9022,55,0.4562,pizzicato
+Viola,cantus,43.5,27.2105,50,0.3125,legato
+Viola,inner 1,44,27.5209,53,2.3438,legato
+Cello,cantus,44,27.5230,41,0.9375,attack
+Clarinet,inner 2,44,27.5247,60,2.2000,attack
+Violin I,inner 4,44.04,27.5580,65,1.1937,attack
+Violin II,inner 3,44.5,27.8364,57,1.5313,attack
+Cello,cantus,45.5,28.4605,48,0.3125,legato
+Cello,cantus,46,28.7730,47,0.3125,legato
+Violin I,inner 4,46,28.7830,67,0.6062,legato
+Cello,cantus,46.5,29.0855,48,0.3125,legato
+Cello,cantus,47,29.3980,45,0.6250,legato
+Violin I,inner 4,47,29.4005,65,0.5437,legato
+Violin II,inner 3,47,29.4037,55,0.4562,pizzicato
+Viola,inner 1,48,30.0214,52,2.3438,attack
+Cello,cantus,48,30.0230,43,0.6250,legato
+Clarinet,inner 2,48,30.0262,60,2.2000,attack
+Violin II,inner 3,48.5,30.3368,55,1.5313,attack
+Violin I,inner 4,48.94,30.6130,64,0.6438,attack
+Cello,cantus,49,30.6480,41,0.3125,legato
+Cello,cantus,49.5,30.9605,40,0.3125,legato
+Cello,cantus,50,31.2730,38,0.9375,legato
+Violin I,inner 4,50,31.2827,62,0.6062,legato
+Violin I,inner 4,51,31.9009,64,0.5437,legato
+Violin II,inner 3,51,31.9050,55,0.4562,pizzicato
+Cello,cantus,51.5,32.2105,36,0.3125,legato
+Viola,inner 1,52,32.5224,50,2.3438,attack
+Cello,cantus,52,32.5230,38,1.2500,legato
+Clarinet,inner 2,52,32.5276,57,2.2000,attack
+Violin I,inner 4,52.04,32.5571,62,1.1937,attack
+Violin II,inner 3,52.5,32.8376,65,1.5313,attack
+Cello,cantus,54,33.7730,45,0.9375,legato
+Violin I,inner 4,54,33.7819,60,0.6062,legato
+Violin I,inner 4,55,34.4019,62,0.5437,legato
+Violin II,inner 3,55,34.4060,64,0.4562,pizzicato
+Violin II,cantus,56,35.0230,69,0.3125,attack
+Cello,inner 1,56,35.0283,46,1.1125,pizzicato
+Clarinet,inner 3,56,35.0304,57,1.2312,attack
+Violin II,cantus,56.5,35.3355,74,0.6250,legato
+Viola,inner 2,56.5,35.3423,50,0.2687,pizzicato
+Violin I,inner 4,56.52,35.3509,77,0.9187,attack
+Viola,inner 2,57.5,35.9599,57,0.2687,pizzicato
+Violin II,cantus,57.5,35.9605,77,0.3125,legato
+Violin II,cantus,58,36.2730,76,0.3125,legato
+Cello,inner 1,58,36.2783,41,0.8250,pizzicato
+Violin I,inner 4,58,36.2807,74,0.6100,legato
+Clarinet,inner 3,58,36.2808,65,1.1438,legato
+Violin II,cantus,58.5,36.5855,74,0.3125,legato
+Viola,inner 2,58.5,36.5924,50,0.2687,pizzicato
+Violin II,cantus,59,36.8980,72,0.3125,legato
+Violin I,inner 4,59,36.9031,77,0.5625,legato
+Viola,inner 2,59.5,37.2099,57,0.2687,pizzicato
+Violin II,cantus,59.5,37.2105,69,0.3125,legato
+Cello,inner 1,59.5,37.2131,46,0.2875,pizzicato
+Violin II,cantus,60,37.5230,70,0.3125,legato
+Cello,inner 1,60,37.5281,43,1.1125,pizzicato
+Clarinet,inner 3,60,37.5312,58,1.2312,attack
+Violin II,cantus,60.5,37.8355,69,0.3125,legato
+Viola,inner 2,60.5,37.8423,50,0.2687,pizzicato
+Violin I,inner 4,60.52,37.8505,77,0.9187,attack
+Violin II,cantus,61,38.1480,67,0.6250,legato
+Viola,inner 2,61.5,38.4600,58,0.2687,pizzicato
+Violin II,cantus,62,38.7730,62,0.3125,legato
+Cello,inner 1,62,38.7778,38,0.8250,pizzicato
+Violin I,inner 4,62,38.7793,79,0.6100,legato
+Clarinet,inner 3,62,38.7814,65,1.1438,legato
+Violin II,cantus,62.5,39.0855,65,0.3125,legato
+Viola,inner 2,62.5,39.0921,50,0.2687,pizzicato
+Violin II,cantus,63,39.3980,69,0.3125,legato
+Violin I,inner 4,63,39.4046,77,0.5625,legato
+Viola,inner 2,63.5,39.7103,58,0.2687,pizzicato
+Violin II,cantus,63.5,39.7105,70,0.3125,legato
+Cello,inner 1,63.5,39.7144,43,0.2875,pizzicato
+Violin II,cantus,64,40.0230,72,0.6250,legato
+Cello,inner 1,64,40.0274,36,1.1125,pizzicato
+Clarinet,inner 3,64,40.0314,55,1.2312,attack
+Viola,inner 2,64.5,40.3417,48,0.2687,pizzicato
+Violin I,inner 4,64.52,40.3507,76,0.9187,attack
+Violin II,cantus,65,40.6480,67,0.3125,legato
+Violin II,cantus,65.5,40.9605,64,0.3125,legato
+Viola,inner 2,65.5,40.9608,55,0.2687,pizzicato
+Violin II,cantus,66,41.2730,67,0.4688,legato
+Cello,inner 1,66,41.2768,43,0.8250,pizzicato
+Violin I,inner 4,66,41.2778,74,0.6100,legato
+Clarinet,inner 3,66,41.2814,64,1.1438,legato
+Viola,inner 2,66.5,41.5912,48,0.2687,pizzicato
+Violin II,cantus,66.75,41.7418,69,0.1563,legato
+Violin II,cantus,67,41.8980,72,0.3125,legato
+Violin I,inner 4,67,41.9060,76,0.5625,legato
+Violin II,cantus,67.5,42.2105,76,0.3125,legato
+Viola,inner 2,67.5,42.2113,55,0.2687,pizzicato
+Cello,inner 1,67.5,42.2154,48,0.2875,pizzicato
+Violin I,cantus,68,42.5230,77,0.9375,attack
+Cello,inner 1,68,42.5262,41,1.1125,pizzicato
+Clarinet,inner 3,68,42.5311,57,1.2312,attack
+Viola,inner 2,68.5,42.8407,48,0.2687,pizzicato
+Violin II,inner 4,68.52,42.8571,77,0.9187,attack
+Violin I,cantus,69.5,43.4605,76,0.3125,legato
+Viola,inner 2,69.5,43.4619,57,0.2687,pizzicato
+Violin I,cantus,70,43.7730,72,0.6250,legato
+Cello,inner 1,70,43.7755,48,0.8250,pizzicato
+Violin II,inner 4,70,43.7771,79,0.6100,legato
+Clarinet,inner 3,70,43.7808,65,1.1438,legato
+Viola,inner 2,70.5,44.0900,48,0.2687,pizzicato
+Violin I,cantus,71,44.3980,69,0.6250,legato
+Violin II,inner 4,71,44.4061,77,0.5625,legato
+Viola,inner 2,71.5,44.7126,57,0.2687,pizzicato
+Cello,inner 1,71.5,44.7158,53,0.2875,pizzicato
+Violin I,cantus,72,45.0230,70,0.3125,legato
+Cello,inner 1,72,45.0248,46,1.1125,pizzicato
+Clarinet,inner 3,72,45.0303,53,1.2312,attack
+Violin I,cantus,72.5,45.3355,74,0.3125,legato
+Viola,inner 2,72.5,45.3393,50,0.2687,pizzicato
+Violin II,inner 4,72.52,45.3578,74,0.9187,attack
+Violin I,cantus,73,45.6480,77,0.6250,legato
+Viola,inner 2,73.5,45.9633,53,0.2687,pizzicato
+Violin I,cantus,74,46.2730,81,0.3125,legato
+Cello,inner 1,74,46.2740,41,0.8250,pizzicato
+Violin II,inner 4,74,46.2785,72,0.6100,legato
+Clarinet,inner 3,74,46.2797,62,1.1438,legato
+Violin I,cantus,74.5,46.5855,79,0.3125,legato
+Viola,inner 2,74.5,46.5886,50,0.2687,pizzicato
+Violin I,cantus,75,46.8980,77,0.3125,legato
+Violin II,inner 4,75,46.9047,74,0.5625,legato
+Violin I,cantus,75.5,47.2105,76,0.3125,legato
+Viola,inner 2,75.5,47.2140,53,0.2687,pizzicato
+Cello,inner 1,75.5,47.2157,46,0.2875,pizzicato
+Clarinet,cantus,76,47.5230,74,0.9375,attack
+Cello,inner 1,76,47.5233,43,1.1125,pizzicato
+Violin II,inner 3,76,47.5276,58,1.2312,attack
+Viola,inner 2,76.5,47.8378,50,0.2687,pizzicato
+Violin I,inner 4,76.52,47.8539,79,0.9187,attack
+Clarinet,cantus,77.5,48.4605,69,0.3125,legato
+Viola,inner 2,77.5,48.4648,58,0.2687,pizzicato
+Cello,inner 1,78,48.7726,38,0.8250,pizzicato
+Clarinet,cantus,78,48.7730,70,0.3125,legato
+Violin I,inner 4,78,48.7755,77,0.6100,legato
+Violin II,inner 3,78,48.7784,67,1.1438,legato
+Clarinet,cantus,78.5,49.0855,69,0.3125,legato
+Viola,inner 2,78.5,49.0871,50,0.2687,pizzicato
+Clarinet,cantus,79,49.3980,67,0.3125,legato
+Violin I,inner 4,79,49.4080,79,0.5625,legato
+Clarinet,cantus,79.5,49.7105,65,0.3125,legato
+Cello,inner 1,79.5,49.7150,43,0.2875,pizzicato
+Viola,inner 2,79.5,49.7154,58,0.2687,pizzicato
+Cello,inner 1,80,50.0220,45,1.1125,pizzicato
+Clarinet,cantus,80,50.0230,64,0.3125,legato
+Violin II,inner 3,80,50.0291,55,1.2312,attack
+Clarinet,cantus,80.5,50.3355,67,0.3125,legato
+Viola,inner 2,80.5,50.3365,49,0.2687,pizzicato
+Violin I,inner 4,80.52,50.3554,76,0.9187,attack
+Clarinet,cantus,81,50.6480,69,0.6250,legato
+Viola,inner 2,81.5,50.9661,55,0.2687,pizzicato
+Cello,inner 1,82,51.2716,40,0.8250,pizzicato
+Clarinet,cantus,82,51.2730,73,0.3125,legato
+Violin I,inner 4,82,51.2758,73,0.6100,legato
+Violin II,inner 3,82,51.2797,64,1.1438,legato
+Clarinet,cantus,82.5,51.5855,76,0.3125,legato
+Viola,inner 2,82.5,51.5859,49,0.2687,pizzicato
+Clarinet,cantus,83,51.8980,79,0.6250,legato
+Violin I,inner 4,83,51.9076,76,0.5625,legato
+Cello,inner 1,83.5,52.2138,45,0.2875,pizzicato
+Viola,inner 2,83.5,52.2166,55,0.2687,pizzicato
+Cello,cantus,84,52.5230,53,0.9375,attack
+Viola,inner 1,84,52.5267,50,1.1125,pizzicato
+Violin II,inner 3,84,52.5303,57,1.2312,attack
+Clarinet,inner 2,84.5,52.8353,50,0.2687,attack
+Violin I,inner 4,84.52,52.8567,77,0.9187,attack
+Cello,cantus,85.5,53.4605,52,0.3125,legato
+Clarinet,inner 2,85.5,53.4668,57,0.2687,attack
+Cello,cantus,86,53.7730,50,0.3125,legato
+Viola,inner 1,86,53.7761,57,0.8250,pizzicato
+Violin I,inner 4,86,53.7766,76,0.6100,legato
+Violin II,inner 3,86,53.7808,65,1.1438,legato
+Cello,cantus,86.5,54.0855,48,0.3125,legato
+Clarinet,inner 2,86.5,54.0857,50,0.2687,attack
+Cello,cantus,87,54.3980,45,0.6250,legato
+Violin I,inner 4,87,54.4066,77,0.5625,legato
+Viola,inner 1,87.5,54.7157,50,0.2875,pizzicato
+Clarinet,inner 2,87.5,54.7164,57,0.2687,attack
+Cello,cantus,88,55.0230,46,0.6250,legato
+Viola,inner 1,88,55.0254,58,1.1125,pizzicato
+Violin II,inner 3,88,55.0311,65,1.2312,attack
+Clarinet,inner 2,88.5,55.3362,50,0.2687,attack
+Violin I,inner 4,88.52,55.3576,74,0.9187,attack
+Cello,cantus,89,55.6480,45,0.3125,legato
+Cello,cantus,89.5,55.9605,41,0.3125,legato
+Clarinet,inner 2,89.5,55.9658,53,0.2687,attack
+Cello,cantus,90,56.2730,38,0.3125,legato
+Viola,inner 1,90,56.2747,53,0.8250,pizzicato
+Violin I,inner 4,90,56.2778,72,0.6100,legato
+Violin II,inner 3,90,56.2814,62,1.1438,legato
+Cello,cantus,90.5,56.5855,41,0.3125,legato
+Clarinet,inner 2,90.5,56.5868,50,0.2687,attack
+Cello,cantus,91,56.8980,43,0.6250,legato
+Violin I,inner 4,91,56.9053,74,0.5625,legato
+Clarinet,inner 2,91.5,57.2152,53,0.2687,attack
+Viola,inner 1,91.5,57.2158,58,0.2875,pizzicato
+Cello,inner 1,92,57.5210,36,1.1125,pizzicato
+Viola,cantus,92,57.5230,55,0.6250,attack
+Violin II,inner 3,92,57.5314,55,1.2312,attack
+Clarinet,inner 2,92.5,57.8374,60,0.2687,attack
+Violin I,inner 4,92.52,57.8580,76,0.9187,attack
+Viola,cantus,93,58.1480,60,0.6250,legato
+Clarinet,inner 2,93.5,58.4645,55,0.2687,attack
+Cello,inner 1,94,58.7714,43,0.8250,pizzicato
+Viola,cantus,94,58.7730,64,0.3125,legato
+Violin I,inner 4,94,58.7793,74,0.6100,legato
+Violin II,inner 3,94,58.7814,64,1.1438,legato
+Viola,cantus,94.5,59.0855,62,0.3125,legato
+Clarinet,inner 2,94.5,59.0882,60,0.2687,attack
+Viola,cantus,95,59.3980,60,0.3125,legato
+Violin I,inner 4,95,59.4039,76,0.5625,legato
+Cello,inner 1,95.5,59.7097,48,0.2875,pizzicato
+Viola,cantus,95.5,59.7105,57,0.3125,legato
+Clarinet,inner 2,95.5,59.7137,55,0.2687,attack
+Cello,inner 1,96,60.0218,41,1.1125,pizzicato
+Viola,cantus,96,60.0230,57,0.3125,attack
+Violin II,inner 3,96,60.0312,57,1.2312,attack
+Viola,cantus,96.5,60.3355,60,0.3125,legato
+Clarinet,inner 2,96.5,60.3389,60,0.2687,attack
+Violin I,inner 4,96.52,60.3578,77,0.9187,attack
+Viola,cantus,97,60.6480,65,0.3125,legato
+Viola,cantus,97.5,60.9605,67,0.3125,legato
+Clarinet,inner 2,97.5,60.9630,57,0.2687,attack
+Cello,inner 1,98,61.2723,48,0.8250,pizzicato
+Violin I,cantus,98,61.2730,81,0.9375,legato
+Clarinet,inner 3,98,61.2740,65,1.1438,legato
+Violin II,inner 4,98,61.2824,79,0.6100,legato
+Viola,inner 2,98.5,61.5860,48,0.2687,pizzicato
+Violin II,inner 4,99,61.9013,77,0.5625,legato
+Cello,inner 1,99.5,62.2087,53,0.2875,pizzicato
+Violin I,cantus,99.5,62.2105,79,0.3125,legato
+Viola,inner 2,99.5,62.2159,57,0.2687,pizzicato
+Cello,inner 1,100,62.5230,45,1.7563,attack
+Violin I,cantus,100,62.5230,76,0.4688,legato
+Viola,inner 2,100,62.5231,49,2.2000,attack
+Violin II,inner 4,100.04,62.5566,64,1.1937,attack
+Clarinet,inner 3,100.5,62.8419,55,1.1250,attack
+Violin I,cantus,100.75,62.9918,74,0.1563,legato
+Violin I,cantus,101,63.1480,73,0.6250,legato
+Violin I,cantus,102,63.7730,69,0.6250,legato
+Violin II,inner 4,102,63.7814,61,0.4688,legato
+Viola,inner 2,104,65.0225,50,2.2000,attack
+Clarinet,cantus,104,65.0230,62,0.9375,attack
+Cello,inner 1,104,65.0244,38,2.3438,attack
+Violin II,inner 3,104.5,65.3367,57,1.5313,attack
+Violin I,inner 4,104.94,65.6138,65,0.6438,attack
+Clarinet,cantus,105.5,65.9605,69,0.3125,legato
+Clarinet,cantus,106,66.2730,68,0.3125,legato
+Violin I,inner 4,106,66.2827,64,0.6062,legato
+Clarinet,cantus,106.5,66.5855,69,0.3125,legato
+Clarinet,cantus,107,66.8980,65,0.6250,legato
+Violin I,inner 4,107,66.9007,65,0.5437,legato
+Violin II,inner 3,107,66.9023,57,0.4562,pizzicato
+Viola,inner 2,108,67.5224,48,2.2000,attack
+Clarinet,cantus,108,67.5230,64,0.6250,legato
+Cello,inner 1,108,67.5258,36,2.3438,attack
+Violin I,inner 4,108.04,67.5580,64,1.1937,attack
+Violin II,inner 3,108.5,67.8364,55,1.5313,attack
+Clarinet,cantus,109,68.1480,62,0.3125,legato
+Clarinet,cantus,109.5,68.4605,60,0.3125,legato
+Clarinet,cantus,110,68.7730,57,0.9375,legato
+Violin I,inner 4,110,68.7830,62,0.6062,legato
+Violin I,inner 4,111,69.4005,64,0.5437,legato
+Violin II,inner 3,111,69.4037,55,0.4562,pizzicato
+Clarinet,cantus,111.5,69.7105,55,0.3125,legato
+Viola,inner 2,112,70.0230,50,1.1250,attack
+Clarinet,cantus,112,70.0230,58,0.9375,legato
+Cello,inner 1,112,70.0271,46,1.2312,attack
+Violin II,inner 3,112.55,70.3683,65,0.8937,attack
+Violin I,inner 4,112.75,70.4947,65,0.7062,attack
+Clarinet,cantus,113.5,70.9605,62,0.3125,legato
+Clarinet,cantus,114,71.2730,64,0.6250,legato
+Viola,inner 2,114,71.2734,49,1.2063,attack
+Violin II,inner 3,114,71.2756,55,1.2125,legato
+Cello,inner 1,114,71.2776,45,1.2375,legato
+Violin I,inner 4,114,71.2827,64,1.0938,attack
+Clarinet,cantus,115,71.8980,61,0.6250,legato
+Clarinet,cantus,116,72.5230,62,1.4063,legato
+Viola,inner 2,116,72.5240,50,1.4250,attack
+Cello,inner 1,116,72.5280,38,1.3500,legato
+Violin II,inner 3,116.06,72.5621,57,1.1937,attack
+Violin I,inner 4,116.13,72.6125,66,1.1375,attack
